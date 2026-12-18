@@ -1,0 +1,82 @@
+// DM Environment file for Desktop.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_INCLUDE
+#include "Aburame.dm"
+#include "academia.dm"
+#include "Adm.dm"
+#include "Akimichi.dm"
+#include "Arial7pt.dm"
+#include "Casa.dm"
+#include "Caverna.dm"
+#include "CavernaAkatsuki.dm"
+#include "chunnin.dm"
+#include "chuva.dm"
+#include "coelhos.dm"
+#include "Crater.dm"
+#include "CREDITOS.dm"
+#include "dano.dm"
+#include "ExameGennin.dm"
+#include "F_Color_Code.dm"
+#include "firedragons.dm"
+#include "genjutsus.dm"
+#include "GM.dm"
+#include "htmllib.dm"
+#include "hud.dm"
+#include "Hyuuga.dm"
+#include "icons.dm"
+#include "Inuzuka.dm"
+#include "jounnin.dm"
+#include "jounnins.dm"
+#include "jounninss.dm"
+#include "JUTSUHUINA.dm"
+#include "jutsus.dm"
+#include "jutsusom.dm"
+#include "jutsuss.dm"
+#include "lol.dm"
+#include "Marionete TESTE.dm"
+#include "medicos.dm"
+#include "mobs.dm"
+#include "moving.dm"
+#include "Nara.dm"
+#include "naruto.dm"
+#include "nevoa.dm"
+#include "Nomes.dm"
+#include "NovoChar.dm"
+#include "obj.dm"
+#include "objcad.dm"
+#include "Police.dm"
+#include "praia.dm"
+#include "prisao.dm"
+#include "quest.dm"
+#include "rasengan.dm"
+#include "ropa.dm"
+#include "rounnins.dm"
+#include "s_missile.dm"
+#include "sabaku.dm"
+#include "selos.dm"
+#include "SistemaLuta.dm"
+#include "sousou.dm"
+#include "Suna.dm"
+#include "tai.dm"
+#include "taijutsu.dm"
+#include "turfs.dm"
+#include "uchiha.dm"
+#include "Velocidade.dm"
+#include "vip.dm"
+#include "XP.dm"
+#include "Yamato.dm"
+#include "Skin.dmf"
+#include "mapa.dmp"
+// END_INCLUDE
+
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+// BEGIN_INTERNALS
+// END_INTERNALS
