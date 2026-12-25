@@ -20,7 +20,7 @@ Its stat system is the most granular of any Naruto game here, and named in Portu
 | **Contents** | 64 source files · 1 map · 363 icon sheets · 1 sound |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-a-lenda-shinobi-br
+https://atomixentertainment.org/naruto-a-lenda-shinobi-br
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
